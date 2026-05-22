@@ -1,0 +1,90 @@
+<view class="container">
+  <view class="header">
+    <view class="back-btn" bindtap="goBack">
+      <text>←</text>
+    </view>
+    <view class="header-center">
+      <text class="header-title">{{library?.name || '聊天室'}}</text>
+      <text class="online-count">{{onlineCount}}人在线</text>
+    </view>
+    <view class="header-right">
+      <text class="menu-icon" bindtap="showMenu">⋮</text>
+    </view>
+  </view>
+
+  <scroll-view class="help-messages" scroll-y wx:if="helpMessages.length > 0">
+    <view class="help-section">
+      <text class="help-title">🆘 求助消息</text>
+    </view>
+    <view class="help-message-item" wx:for="{{helpMessages}}" wx:key="id">
+      <view class="help-content">
+        <text class="help-nickname">{{item.nickname}}</text>
+        <text class="help-text">{{item.content}}</text>
+        <text class="help-time">{{item.timeText}}</text>
+      </view>
+      <view class="help-actions">
+        <text class="action-btn" bindtap="reportMessage" data-message="{{item}}">举报</text>
+        <text class="action-btn" bindtap="applyPrivateChat" data-session="{{item.sessionId}}">私聊</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <scroll-view 
+    class="messages-container" 
+    scroll-y 
+    scroll-into-view="{{scrollToId}}"
+    bindscrolltolower="loadMoreMessages"
+  >
+    <view class="message-list">
+      <view 
+        class="message-item" 
+        wx:for="{{messages}}" 
+        wx:key="id" 
+        id="msg-{{item.id}}"
+      >
+        <view class="message-avatar">
+          <text>{{item.nickname.charAt(0)}}</text>
+        </view>
+        <view class="message-content">
+          <text class="message-nickname">{{item.nickname}}</text>
+          <text class="message-text">{{item.content}}</text>
+          <text class="message-time">{{item.timeText}}</text>
+        </view>
+        <view class="message-actions">
+          <text class="action-btn" bindtap="reportMessage" data-message="{{item}}">举报</text>
+          <text class="action-btn" bindtap="applyPrivateChat" data-session="{{item.sessionId}}">私聊</text>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="input-area">
+    <view class="quick-actions">
+      <text class="quick-btn help-btn" bindtap="sendHelpMessage">🆘 求助</text>
+      <text class="quick-btn partner-btn" bindtap="sendPartnerMessage">🤝 求搭子</text>
+    </view>
+    <view class="input-row">
+      <input 
+        class="input-field" 
+        placeholder="输入消息..." 
+        value="{{inputText}}"
+        bindinput="onInput"
+        bindconfirm="sendMessage"
+      />
+      <view class="send-btn" bindtap="sendMessage">
+        <text>发送</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="menu-modal" wx:if="showMenuModal" bindtap="hideMenu">
+    <view class="menu-content" catchtap="stopPropagation">
+      <view class="menu-item" bindtap="exitChat">
+        <text>退出聊天室</text>
+      </view>
+      <view class="menu-item" bindtap="clearMessages">
+        <text>清空消息</text>
+      </view>
+    </view>
+  </view>
+</view>

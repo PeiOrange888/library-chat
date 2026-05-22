@@ -1,0 +1,49 @@
+<view class="container">
+  <view class="header">
+    <view class="back-btn" bindtap="goBack">
+      <text>←</text>
+    </view>
+    <text class="header-title">选择身份</text>
+    <view class="placeholder"></view>
+  </view>
+
+  <view class="library-info">
+    <text class="library-name">{{library?.name || '海沧区图书馆'}}</text>
+    <text class="library-hint">今天想以什么身份加入聊天？</text>
+  </view>
+
+  <view class="tags-grid">
+    <view 
+      class="tag-item {{selectedTag?.id === tag.id ? 'selected' : ''}}" 
+      wx:for="{{tags}}" 
+      wx:key="id" 
+      bindtap="selectTag" 
+      data-tag="{{tag}}"
+    >
+      <text class="tag-icon">{{tag.icon}}</text>
+      <text class="tag-label">{{tag.label}}</text>
+      <view class="tag-badge" wx:if="{{tag.isSpecial}}">
+        <text>特殊</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="custom-input" wx:if="selectedTag">
+    <input 
+      class="input-field" 
+      placeholder="自定义标签内容（可选）" 
+      value="{{customText}}"
+      bindinput="onCustomInput"
+      maxlength="20"
+    />
+  </view>
+
+  <view class="enter-btn" bindtap="enterChat" wx:if="selectedTag">
+    <text>进入聊天室</text>
+  </view>
+
+  <view class="tips">
+    <text class="tips-icon">💡</text>
+    <text class="tips-text">每次进入都会重新选择身份，保护您的隐私</text>
+  </view>
+</view>

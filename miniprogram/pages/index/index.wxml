@@ -1,0 +1,47 @@
+<view class="container">
+  <view class="header">
+    <view class="logo">📚</view>
+    <text class="title">图书馆聊天室</text>
+    <text class="subtitle">匿名交流，轻松搭讪</text>
+  </view>
+
+  <view class="location-section" wx:if="{{!hasLocation}}">
+    <view class="location-btn" bindtap="getLocation">
+      <text class="location-icon">📍</text>
+      <text class="location-text">获取位置</text>
+    </view>
+    <text class="location-hint">需要获取位置以找到附近的图书馆</text>
+  </view>
+
+  <view class="libraries-list" wx:else>
+    <view class="section-title">
+      <text class="section-icon">🏛️</text>
+      <text>附近的图书馆</text>
+    </view>
+    
+    <view class="library-item" wx:for="{{libraries}}" wx:key="_id" bindtap="selectLibrary" data-library="{{item}}">
+      <view class="library-info">
+        <text class="library-name">{{item.name}}</text>
+        <text class="library-address">{{item.address}}</text>
+      </view>
+      <view class="library-distance">
+        <text class="distance-icon">📏</text>
+        <text>{{item.distance}}m</text>
+      </view>
+    </view>
+
+    <view class="manual-select" bindtap="showAllLibraries">
+      <text class="manual-icon">🔍</text>
+      <text>查看所有图书馆</text>
+    </view>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">
+    <text class="loading-icon">⏳</text>
+    <text>加载中...</text>
+  </view>
+
+  <view class="footer">
+    <text>📍 仅在图书馆附近可进入</text>
+  </view>
+</view>

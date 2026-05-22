@@ -1,0 +1,38 @@
+# 微信开发者工具生成的文件
+.DS_Store
+*.log
+*.swp
+*.swo
+*.bak
+
+# 项目配置文件
+project.private.config.json
+miniprogram/project.private.config.json
+
+# 云开发配置
+cloudfunctions/**/node_modules/
+cloudfunctions/**/*.log
+
+# 微信小程序缓存
+miniprogram/.miniprogram/
+miniprogram/dist/
+
+# npm依赖
+node_modules/
+package-lock.json
+yarn.lock
+
+# 编辑器配置
+.vscode/
+.idea/
+*.iml
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 操作系统文件
+Thumbs.db
+ehthumbs.db
+desktop.ini

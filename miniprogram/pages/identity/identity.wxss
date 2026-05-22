@@ -1,0 +1,140 @@
+.container {
+  min-height: 100vh;
+  background: #F5F7FA;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40rpx;
+  background: #fff;
+}
+
+.back-btn {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  color: #333;
+}
+
+.header-title {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.placeholder {
+  width: 60rpx;
+}
+
+.library-info {
+  padding: 40rpx;
+  text-align: center;
+}
+
+.library-name {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.library-hint {
+  font-size: 28rpx;
+  color: #999;
+}
+
+.tags-grid {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 40rpx;
+  gap: 20rpx;
+}
+
+.tag-item {
+  width: calc(33.33% - 14rpx);
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx 20rpx;
+  text-align: center;
+  border: 3rpx solid transparent;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.tag-item.selected {
+  border-color: #667eea;
+  background: rgba(102, 126, 234, 0.1);
+}
+
+.tag-icon {
+  display: block;
+  font-size: 48rpx;
+  margin-bottom: 10rpx;
+}
+
+.tag-label {
+  font-size: 26rpx;
+  color: #333;
+}
+
+.tag-badge {
+  position: absolute;
+  top: -10rpx;
+  right: -10rpx;
+  background: #FF6347;
+  color: #fff;
+  font-size: 20rpx;
+  padding: 4rpx 12rpx;
+  border-radius: 20rpx;
+}
+
+.custom-input {
+  padding: 30rpx 40rpx;
+}
+
+.input-field {
+  width: 100%;
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 25rpx 30rpx;
+  font-size: 28rpx;
+  border: 2rpx solid #eee;
+}
+
+.enter-btn {
+  margin: 20rpx 40rpx;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 30rpx;
+  border-radius: 100rpx;
+  text-align: center;
+}
+
+.enter-btn text {
+  font-size: 32rpx;
+  color: #fff;
+  font-weight: 500;
+}
+
+.tips {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx;
+  margin-top: 40rpx;
+}
+
+.tips-icon {
+  font-size: 32rpx;
+  margin-right: 10rpx;
+}
+
+.tips-text {
+  font-size: 24rpx;
+  color: #999;
+}

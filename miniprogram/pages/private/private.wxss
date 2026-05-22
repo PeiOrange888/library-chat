@@ -1,0 +1,243 @@
+.container {
+  min-height: 100vh;
+  background: #F5F7FA;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40rpx;
+  background: #fff;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.back-btn {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  color: #333;
+}
+
+.header-center {
+  flex: 1;
+  text-align: center;
+}
+
+.header-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.timer {
+  font-size: 26rpx;
+  color: #FF6347;
+  padding: 8rpx 16rpx;
+  background: rgba(255, 99, 71, 0.1);
+  border-radius: 8rpx;
+}
+
+.messages-container {
+  flex: 1;
+  padding: 20rpx;
+}
+
+.message-list {
+  padding-bottom: 20rpx;
+}
+
+.message-item {
+  display: flex;
+  padding: 20rpx 0;
+}
+
+.message-item.me {
+  flex-direction: row-reverse;
+}
+
+.message-avatar {
+  width: 70rpx;
+  height: 70rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  color: #fff;
+  margin: 0 20rpx;
+  flex-shrink: 0;
+}
+
+.message-content {
+  max-width: 70%;
+}
+
+.message-text {
+  display: block;
+  background: #fff;
+  padding: 20rpx 30rpx;
+  border-radius: 20rpx;
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.message-item.me .message-text {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.message-time {
+  font-size: 22rpx;
+  color: #999;
+}
+
+.message-item.me .message-time {
+  text-align: right;
+}
+
+.timer-warning {
+  background: rgba(255, 99, 71, 0.1);
+  padding: 15rpx;
+  text-align: center;
+}
+
+.timer-warning text {
+  font-size: 26rpx;
+  color: #FF6347;
+}
+
+.input-area {
+  background: #fff;
+  padding: 20rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+}
+
+.actions-row {
+  display: flex;
+  gap: 20rpx;
+  margin-bottom: 20rpx;
+}
+
+.extend-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #98FB98 0%, #32CD32 100%);
+  padding: 20rpx;
+  border-radius: 100rpx;
+  text-align: center;
+}
+
+.extend-btn text {
+  font-size: 28rpx;
+  color: #006400;
+  font-weight: 500;
+}
+
+.end-btn {
+  flex: 1;
+  background: #f0f0f0;
+  padding: 20rpx;
+  border-radius: 100rpx;
+  text-align: center;
+}
+
+.end-btn text {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.input-field {
+  flex: 1;
+  background: #f5f5f5;
+  border-radius: 100rpx;
+  padding: 25rpx 30rpx;
+  font-size: 28rpx;
+}
+
+.send-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 25rpx 40rpx;
+  border-radius: 100rpx;
+}
+
+.send-btn text {
+  font-size: 28rpx;
+  color: #fff;
+  font-weight: 500;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  width: 80%;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  text-align: center;
+}
+
+.modal-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.modal-content-text {
+  display: block;
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 40rpx;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 20rpx;
+}
+
+.modal-btn {
+  flex: 1;
+  padding: 25rpx;
+  border-radius: 100rpx;
+  text-align: center;
+}
+
+.modal-btn.cancel {
+  background: #f0f0f0;
+}
+
+.modal-btn.cancel text {
+  color: #666;
+}
+
+.modal-btn.confirm {
+  background: linear-gradient(135deg, #FF6347 0%, #FF4500 100%);
+}
+
+.modal-btn.confirm text {
+  color: #fff;
+}

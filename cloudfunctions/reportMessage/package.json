@@ -1,0 +1,9 @@
+{
+  "name": "reportMessage",
+  "version": "1.0.0",
+  "description": "举报消息云函数",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
