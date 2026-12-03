@@ -1,5 +1,4 @@
 # 📚 图书馆匿名聊天小程序
-vless://f09532f3-e0cd-45f1-85b0-c576cc67385f@137.220.35.15:16888?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dash.cloudflare.com&fp=chrome&pbk=VFxP-nQW2k6749_rF9BZ7APGujs2loiL3MAsjzdEcBU&type=tcp&headerType=none#233boy-reality-137.220.35.15
 
 一个基于微信小程序的图书馆匿名聊天应用，让同在图书馆的读者可以匿名交流，解决线下搭讪的勇气问题。
 
